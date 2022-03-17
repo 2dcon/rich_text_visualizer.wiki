@@ -2,9 +2,9 @@
 
 A web tool that displays the color of the text from its hex color code. Made with Python 3 + Flask.
 
-## Format of rich text:
+### Format of rich text:
 [hex code] text [-]
 
-## Example:
+### Example:
 plain[32a852] green [803e9e]purlple[-] green [-]plain
 
