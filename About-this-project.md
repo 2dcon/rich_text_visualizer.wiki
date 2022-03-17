@@ -1,5 +1,5 @@
 A webpage that displays the color of the text from its hex color code.
-Made with Flask.
+Made with Python + Flask.
 
 Format of rich text:
 [hex code] text [-]
