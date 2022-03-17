@@ -1,6 +1,6 @@
 # About this project
 
-A web tool that displays the color of the text from its hex color code. Made with Python 3 + Flask.
+A web tool for displaying the color of the text from its hex color code. Made with Python 3 + Flask.
 
 ### Format of rich text:
 [hex code] text [-]
